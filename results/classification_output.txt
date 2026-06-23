@@ -1,0 +1,11 @@
+Accuracy = 0.83
+
+Predicted: in_domain | Actual: in_domain
+Predicted: out_domain | Actual: out_domain
+Predicted: in_domain | Actual: out_domain
+Predicted: in_domain | Actual: in_domain
+Predicted: out_domain | Actual: out_domain
+Predicted: in_domain | Actual: in_domain
+Predicted: out_domain | Actual: out_domain
+Predicted: in_domain | Actual: in_domain
+Predicted: out_domain | Actual: in_domain
